@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">TalumpokApp</string>
+    <string name="username_hint">Username</string>
+    <string name="password_hint">Password</string>
+    <string name="login_button">Login</string>
+    <string name="register_button">Register</string>
+    <string name="full_name_hint">Full Name</string>
+    <string name="email_hint">Email</string>
+    <string name="welcome_dashboard">Welcome to Dashboard</string>
+    <string name="issue_hint">Describe the issue</string>
+    <string name="submit_button">Submit</string>
+    <string name="announcements_content">Barangay Meeting at 5PM\nNo Classes Tomorrow\nFlood Alert Level 2</string>
+    <string name="announcements_button">Announcements</string>
+    <string name="transportation_button">Transportation</string>
+    <string name="report_issue_button">Report Issue</string>
+    <string name="barangay_announcements_title">Barangay Announcements</string>
+    <string name="enter_announcement_hint">Enter announcement</string>
+    <string name="add_announcement_button">Add Announcement</string>
+    <string name="no_announcements_yet">No announcements yet</string>
+    <string name="request_page_button">Request Documents</string>
+    <string name="request_page_title">Request Barangay Documents</string>
+    <string name="barangay_certification_button">Barangay Certification</string>
+    <string name="barangay_clearance_button">Barangay Clearance</string>
+    <string name="barangay_indigency_button">Barangay Certificate of Indigency</string>
+    <string name="view_announcements_title">View Announcements</string>
+</resources>
